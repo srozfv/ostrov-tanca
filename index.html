@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="«Остров танца» — детская хореографическая студия при клубе «Дружба» в Верхней Салде. Программа, история и контакты.">
+  <meta name="theme-color" content="#35131f">
+  <title>Остров танца — хореографическая студия в Верхней Салде</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./form.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img class="mark" src="./logo.svg" alt="" width="50" height="50"><span>Остров танца<small>Хореографическая студия</small></span></a>
+      <nav aria-label="Разделы сайта"><a href="#studio">О студии</a><a href="#program">Программа</a><a href="#contacts">Контакты</a></nav>
+      <a class="button outline" href="#join">Узнать о наборе</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Верхняя Салда · Клуб «Дружба»</p>
+          <h1 id="title">Остров<br>танца</h1>
+          <p class="intro">Детская хореографическая студия. От первых шагов в танцевальном зале до выступлений на сцене.</p>
+          <a class="button gold" href="#join">Узнать о наборе</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="./stage.jpg" width="1536" height="1024" alt="Танцевальный ансамбль на сцене в тёплом театральном свете" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+    <section class="wrap story section" id="studio">
+      <div>
+        <p class="eyebrow">Образцовый коллектив</p>
+        <h2>От репетиции<br>до сцены</h2>
+      </div>
+      <div class="story-copy">
+        <p>«Остров танца» — детская хореографическая студия в Верхней Салде. Коллектив основан в 1992 году и занимается в клубе «Дружба».</p>
+        <p>На репетициях дети работают над осанкой и координацией, учатся слышать ритм и двигаться в ансамбле. Постепенно отдельные движения складываются в танец, в котором важны точность, согласованность и выразительность.</p>
+        <p>С коллективом работали балетмейстеры Левина Любовь Фёдоровна и Евстафьева Юлия Александровна. «Остров танца» выступал на городских концертах и представлял Верхнюю Салду на всероссийских и международных фестивалях.</p>
+      </div>
+    </section>
+    <section class="program section" id="program">
+      <div class="wrap">
+        <h2>Что изучают в студии</h2>
+        <div class="program-grid">
+          <article><h3>Классический танец</h3><p>Осанка, координация и базовые движения.</p></article>
+          <article><h3>Характерный танец</h3><p>Сценическая форма народного танца, работа с характером и манерой исполнения.</p></article>
+          <article><h3>Джаз-модерн</h3><p>Ритм, пластика и выразительность в современной хореографии.</p></article>
+          <article><h3>Гимнастика и музыкальная грамота</h3><p>Физическая подготовка и умение соотносить движение с музыкой.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="join section" id="join">
+      <div class="wrap join-grid">
+        <div>
+          <p class="eyebrow">Первое знакомство</p>
+          <h2>Узнать о наборе</h2>
+          <p class="intro">По архивным объявлениям, детские группы набирали примерно с четырёх лет. Возраст для текущего набора, наличие мест и расписание можно уточнить в клубе «Дружба».</p>
+          <a class="join-phone" href="tel:+73434550022">+7343-455-00-22</a>
+        </div>
+        <form class="lead-form" id="lead-form" method="post">
+          <h3>Заявка на обратный звонок</h3>
+          <p id="form-mode" class="mode">Для проверки формы используйте вымышленные контакты.</p>
+          <label for="name">Имя родителя или представителя</label>
+          <input id="name" name="name" type="text" autocomplete="given-name" required minlength="2" maxlength="80">
+          <label for="phone">Телефон для связи</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required maxlength="30">
+          <button class="button primary" type="submit" disabled>Проверить отправку</button>
+          <noscript>Для проверки формы включите JavaScript. О наборе можно узнать по телефону клуба.</noscript>
+          <p id="form-result" class="result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section class="wrap section contacts" id="contacts">
+      <div>
+        <p class="eyebrow">Верхняя Салда</p><h2>Контакты</h2>
+        <p>Клуб «Дружба»<br>ул. Энгельса, 87, корп. 1</p>
+        <a href="https://yandex.ru/maps/?text=Верхняя%20Салда%2C%20улица%20Энгельса%2C%2087%20корпус%201">Открыть на карте</a>
+      </div>
+      <div class="phone-list">
+        <span>Клуб «Дружба»</span><a href="tel:+73434550022">+7343-455-00-22</a>
+        <span>ДК Агаркова, справочная</span><a href="tel:+73434552204">+7343-455-22-04</a>
+        <span>ДК Агаркова, касса</span><a href="tel:+73434550313">+7343-455-03-13</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-grid">
+      <p>Хореографическая студия «Остров танца»</p>
+      <a href="https://vk.ru/club26621062">ВКонтакте</a>
+      <details><summary>Источники</summary><ul>
+        <li><a href="https://dkagarkova.wordpress.com/образцовый-коллектив-хореографическ/">Страница коллектива на сайте ДК</a></li>
+        <li><a href="https://v-salda.ru/administratsiya/munitsipalnye-predpriyatiya-i-uchrezhdeniya/ckdk.php">Контакты на сайте администрации</a></li>
+        <li><a href="https://vsalde.ru/afisha/14337-dvorec-kultury-imeni-agarkova-i-klub-druzhba-obyavlyayut-nabor-v-tvorcheskie-kollektivy.html">Архивное объявление о наборе</a></li>
+      </ul></details>
+    </div>
+  </footer>
+</body>
+</html>
